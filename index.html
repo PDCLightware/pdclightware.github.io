@@ -97,7 +97,7 @@
   .card .tag { text-align: center; color: var(--muted); font-size: .9rem; margin-bottom: 14px; }
   .card ul { list-style: none; margin: 12px 0 18px; }
   .card ul li { padding: 6px 0 6px 22px; position: relative; font-size: .95rem; }
-  .card ul li::before { content: "✓"; position: absolute; left: 0; color: var(--verde-claro); font-weight: bold; }
+  .card ul li::before { content: "›"; position: absolute; left: 0; color: var(--verde-claro); font-weight: bold; }
   .card .req { background: #f0ede4; border-radius: 8px; padding: 10px 12px; font-size: .85rem; color: var(--muted); margin-bottom: 16px; }
   .card .actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
   .sim { background: var(--card); border: 1px solid var(--borde); border-radius: 14px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,.06); }
@@ -146,6 +146,9 @@
 </head>
 <body>
 
+<div style="background:#fff3cd;color:#856404;text-align:center;padding:8px 12px;font-size:.85rem;font-weight:bold;border-bottom:1px solid #f0e0a0;">
+  Aviso: estamos preparando la actualización <strong>v1.1.0</strong> · mantenimiento / mejorando paquetes multiplataforma. Algunas descargas permanecen deshabilitadas mientras subimos la nueva versión.
+</div>
 <header>
   <div class="container">
     <div class="brand" style="display:flex;align-items:center;gap:8px;"><img src="./logo_pdclightware.svg" alt="PDCLightware" width="48" height="48" style="width:48px;height:48px;display:block;border-radius:10px;border:1px solid rgba(212,182,111,0.45);">PDC<span>Lightware</span></div>
@@ -165,11 +168,11 @@
     <div class="lema">"Software profesional, universal y sin relleno · Rendimiento real desde 1 GB de RAM"</div>
     <p class="pv">Licencias perpetuas v1.x. 100% offline y local. Sin suscripciones mensuales. Multiplataforma (Linux, Windows, macOS). Tus datos se quedan en tu equipo. Privacidad total.</p>
     <div class="badges">
-      <span class="badge">⚡ Ligero (1–3 GB RAM)</span>
-      <span class="badge">🔒 100% local / offline</span>
-      <span class="badge">♾️ Licencia perpetua v1.x</span>
-      <span class="badge">🖥️ Linux · Windows · macOS</span>
-      <span class="badge">🚫 Sin suscripciones</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><path d="m13 2-9 12h7l-1 8 9-12h-7Z"/></svg> <span class="badge">Ligero (1–3 GB RAM)</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> <span class="badge">100% local / offline</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><path d="M12 12c-4-3-7-5-7-8 4 0 7 2 7 5 0-3 3-5 7-5 0 3-3 5-7 8Z"/><path d="M12 12c-4 3-7 5-7 8 4 0 7-2 7-5 0 3 3 5 7 5 0-3-3-5-7-8Z"/></svg> <span class="badge">Licencia perpetua v1.x</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/><path d="M12 16v4"/></svg> <span class="badge">Linux · Windows · macOS</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><circle cx="12" cy="12" r="9"/><path d="m5 5 14 14"/></svg> <span class="badge">Sin suscripciones</span>
     </div>
     <a class="btn btn-primary" href="#productos">Ver productos</a>
     <a class="btn btn-ghost" href="#simuladores" style="margin-left:8px;">Probar simuladores</a>
@@ -185,7 +188,7 @@
       <div class="card">
         <img class="logo" src="./assets/img/logo_canarivum.svg" alt="CANARIVUM">
         <img src="./assets/identidad_canarivum.jpg" alt="CANARIVUM — identidad oficial" style="width:100%;height:auto;max-height:none;object-fit:contain;display:block;border-radius:10px;border:1px solid var(--borde);margin-bottom:14px;" loading="lazy">
-        <h3>CANARIVUM v1.0.0</h3>
+        <h3>CANARIVUM v1.1.0</h3>
         <div class="tag">Gestión ornitológica profesional</div>
         <ul>
           <li>Cuaderno de campo y trazabilidad completa</li>
@@ -197,16 +200,16 @@
         </ul>
         <div class="req">Requisitos: 2 núcleos · 1 GB RAM · Python 3.x · Navegador moderno.</div>
         <div class="actions">
-          <button type="button" class="btn btn-primary" disabled aria-disabled="true" style="opacity:.55;cursor:not-allowed;" title="Próximamente · v1.0.1">Próximamente · v1.0.1</button>
-          <a class="btn btn-primary" href="https://github.com/PDCLightware/releases/releases/latest/download/CANARIVUM-Demo-macOS.zip" download>⬇ CANARIVUM Demo · macOS</a>
-          <a class="btn btn-primary" href="https://github.com/PDCLightware/releases/releases/latest/download/CANARIVUM-Demo-Linux.zip" download>⬇ CANARIVUM Demo · Linux</a>
+          <button type="button" class="btn btn-primary" disabled aria-disabled="true" style="opacity:.55;cursor:not-allowed;" title="Próximamente · v1.1.0">Próximamente · v1.1.0</button>
+          <a class="btn btn-primary" href="https://github.com/PDCLightware/releases/releases/latest/download/CANARIVUM-Demo-macOS.zip" download><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> CANARIVUM Demo · macOS</a>
+          <a class="btn btn-primary" href="https://github.com/PDCLightware/releases/releases/latest/download/CANARIVUM-Demo-Linux.zip" download><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> CANARIVUM Demo · Linux</a>
         </div>
       </div>
       <!-- LumenFlow -->
       <div class="card">
         <img class="logo" src="./assets/img/logo_lumenflow.svg" alt="LumenFlow">
-        <img src="./assets/identidad_lumenflow.svg" alt="LumenFlow v1.0.0 — Control Solar Profesional" style="width:100%;height:auto;max-height:none;object-fit:contain;display:block;border-radius:10px;border:1px solid var(--borde);margin-bottom:14px;" loading="lazy">
-        <h3>LumenFlow v1.0.0</h3>
+        <img src="./assets/identidad_lumenflow.svg" alt="LumenFlow v1.1.0 — Control Solar Profesional" style="width:100%;height:auto;max-height:none;object-fit:contain;display:block;border-radius:10px;border:1px solid var(--borde);margin-bottom:14px;" loading="lazy">
+        <h3>LumenFlow v1.1.0</h3>
         <div class="tag">Controlador profesional de iluminación USB/HID</div>
         <ul>
           <li>Control TC-420 (MindMotion MM32) por USB/HID</li>
@@ -218,7 +221,7 @@
         </ul>
         <div class="req">Control local · Puerto 8960 · Sin conexión a internet requerida.</div>
         <div class="actions">
-          <a class="btn btn-secondary" href="https://github.com/PDCLightware/releases/releases/latest/download/LumenFlow-Demo-Multiplataforma.zip" download>⬇ Descargar Demo LumenFlow (CH1 máx. 3 %)</a>
+          <a class="btn btn-secondary" href="https://github.com/PDCLightware/releases/releases/latest/download/LumenFlow-Demo-Multiplataforma.zip" download><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Descargar Demo LumenFlow (CH1 máx. 3 %)</a>
         </div>
       </div>
     </div>
@@ -232,7 +235,7 @@
     <div class="grid2" style="align-items:stretch;">
       <!-- LumenFlow -->
       <div class="card">
-        <h3 style="margin-top:0;">LumenFlow v1.0 (Individual)</h3>
+        <h3 style="margin-top:0;">LumenFlow v1.1.0 (Individual)</h3>
         <div class="tag">Controlador profesional de iluminación TC-420</div>
         <p style="margin:14px 0;line-height:1.7;">
   <strong>Licencia 1 PC:</strong> <s style="color:var(--muted);">19 €</s> <strong style="font-size:1.4rem;color:var(--verde);">15 €</strong> pago único<br>
@@ -242,7 +245,7 @@
       </div>
       <!-- CANARIVUM -->
       <div class="card">
-        <h3 style="margin-top:0;">CANARIVUM v1.0 (Individual)</h3>
+        <h3 style="margin-top:0;">CANARIVUM v1.1.0 (Individual)</h3>
         <div class="tag">Gestión ornitológica profesional</div>
         <p style="margin:14px 0;line-height:1.7;">
   <strong>Licencia 1 PC:</strong> <s style="color:var(--muted);">29 €</s> <strong style="font-size:1.4rem;color:var(--verde);">24 €</strong> pago único<br>
@@ -273,7 +276,7 @@
       <!-- Simulador 1 -->
       <div class="sim">
         <h3>Mini-CANARIVUM en vivo</h3>
-        <p class="note">Da de alta hasta 3 ejemplares de prueba y previsualiza una ficha/pedigrí simplificado al instante.</p>
+        <p class="note">Da de alta hasta 5 ejemplares de prueba y previsualiza una ficha/pedigrí simplificado al instante.</p>
         <div class="sim-row">
           <input id="sim1-anilla" type="text" placeholder="Anilla (ej. 1/2025/A-01)" maxlength="20">
           <select id="sim1-sexo">
@@ -401,9 +404,9 @@
         <textarea id="f-mensaje" placeholder="Describe tu consulta o incidencia..."></textarea>
       </div>
       <div class="form-actions">
-        <button class="btn btn-primary" id="f-copiar">📋 Copiar resumen</button>
-        <button class="btn btn-secondary" id="f-mailto">✉️ Abrir correo</button>
-        <a class="btn btn-secondary" href="mailto:pdclightware@gmail.com">✉️ pdclightware@gmail.com</a>
+        <button class="btn btn-primary" id="f-copiar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4V2h8v2"/></svg> Copiar resumen</button>
+        <button class="btn btn-secondary" id="f-mailto"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Abrir correo</button>
+        <a class="btn btn-secondary" href="mailto:pdclightware@gmail.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> pdclightware@gmail.com</a>
       </div>
       <div class="copy-box" id="f-resumen"></div>
     </div>
@@ -412,7 +415,7 @@
 
 <footer>
   <div class="container">
-    <p>© 2026 PDCLightware · Software profesional, universal y sin relleno.</p>
+    <p>Copyright 2026 PDCLightware · Software profesional, universal y sin relleno.</p>
     <p>Licencias perpetuas v1.x · 100% local y offline · <a href="#contacto">Soporte</a></p>
   </div>
 </footer>
@@ -421,17 +424,17 @@
 (function(){
   // ---------- Simulador 1: Mini-CANARIVUM ----------
   var sim1 = { items: [] };
-  var MAX = 3;
+  var MAX = 5;
   function renderSim1(){
     var tbody = document.querySelector('#sim1-table tbody');
     tbody.innerHTML = '';
     sim1.items.forEach(function(it, idx){
       var tr = document.createElement('tr');
-      tr.innerHTML = '<td>'+it.anilla+'</td><td>'+(it.sexo==='M'?'♂ Macho':'♀ Hembra')+'</td><td>'+it.gama+'</td><td>'+(it.pareja||'—')+'</td>';
+      tr.innerHTML = '<td>'+it.anilla+'</td><td>'+(it.sexo==='M'?'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><circle cx="12" cy="7" r="4"/><path d="M12 12v9"/><path d="M12 15 8 19"/><path d="M12 15l4 4"/></svg> Macho':'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle;margin-right:4px;"><circle cx="12" cy="8" r="4"/><path d="M12 12v9"/><path d="M8 17h8"/><path d="M12 14v4"/></svg> Hembra')+'</td><td>'+it.gama+'</td><td>'+(it.pareja||'—')+'</td>';
       tbody.appendChild(tr);
     });
     var msg = document.getElementById('sim1-msg');
-    if (sim1.items.length >= MAX) { msg.textContent = 'Límite de la demo alcanzado (3 ejemplares).'; msg.style.color = '#c62828'; }
+    if (sim1.items.length >= MAX) { msg.textContent = 'Límite de la demo alcanzado (5 ejemplares).'; msg.style.color = '#c62828'; }
     else { msg.textContent = 'Ejemplares: '+sim1.items.length+' / '+MAX; msg.style.color = '#555'; }
     // pedigri simplificado
     var box = document.getElementById('sim1-pedigri');
@@ -447,7 +450,7 @@
     box.innerHTML = html;
   }
   document.getElementById('sim1-add').addEventListener('click', function(){
-    if (sim1.items.length >= MAX) { alert('Límite de la demo: 3 ejemplares.'); return; }
+    if (sim1.items.length >= MAX) { alert('Límite de la demo: 5 ejemplares.'); return; }
     var anilla = document.getElementById('sim1-anilla').value.trim();
     if (!anilla) { alert('Introduce una anilla.'); return; }
     var sexo = document.getElementById('sim1-sexo').value;
@@ -559,9 +562,9 @@
   function validateLic(v){
     v = v.trim().toUpperCase();
     if (!v) { licStatus.textContent = ''; licStatus.className = 'license-status'; return false; }
-    if (licRegex.test(v)) { licStatus.textContent = '✓ Licencia Perpetua v1.x Verificada'; licStatus.className = 'license-status ok'; return true; }
-    if (pedidoRegex.test(v)) { licStatus.textContent = '✓ Nº de pedido válido'; licStatus.className = 'license-status ok'; return true; }
-    licStatus.textContent = '⚠ Formato no reconocido (ej. PDC-AB12-CD34-EF56)'; licStatus.className = 'license-status bad'; return false;
+    if (licRegex.test(v)) { licStatus.textContent = 'OK Licencia Perpetua v1.x Verificada'; licStatus.className = 'license-status ok'; return true; }
+    if (pedidoRegex.test(v)) { licStatus.textContent = 'OK Nº de pedido válido'; licStatus.className = 'license-status ok'; return true; }
+    licStatus.textContent = 'Aviso: formato no reconocido (ej. PDC-AB12-CD34-EF56)'; licStatus.className = 'license-status bad'; return false;
   }
   licInput.addEventListener('input', function(){ validateLic(licInput.value); });
 
